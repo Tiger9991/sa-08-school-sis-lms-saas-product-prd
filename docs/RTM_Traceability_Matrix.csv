@@ -1,0 +1,3 @@
+ReqID,Description,Priority,UATCase,Status
+SIS-FR-01,"Notify parents automatically within 10 minutes of marked morning absence",High,UAT-SIS-02,Baseline Approved
+SIS-FR-02,"Calculate weighted GPA and term standing across configurable grading scales",High,UAT-SIS-05,Baseline Approved
